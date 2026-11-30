@@ -254,9 +254,9 @@ function transmissionsPageHtml(): string {
   <title>Transmission Log | Ghost Signal</title>
   <meta name="description" content="Public record of every call and chat to the Ghost Signal AI hotline. Everything shared becomes part of the signal." />
   <link rel="canonical" href="https://ghost.claims/transmissions" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=726a8a9f3eb3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=726a8a9f3eb3" />
+  <link rel="manifest" href="/site.webmanifest?v=726a8a9f3eb3" />
   <meta name="theme-color" content="#060610" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1443,7 +1443,7 @@ app.get("/api/docs", (c) => {
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=726a8a9f3eb3" />
   <link rel="icon" href="/favicon.ico?v=726a8a9f3eb3" sizes="any" />
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=726a8a9f3eb3" />
-  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="manifest" href="/site.webmanifest?v=726a8a9f3eb3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
