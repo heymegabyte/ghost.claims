@@ -454,8 +454,8 @@ function publicPreparednessLetterHtml(): string {
   <meta property="og:url" content="https://ghost.claims/open-letter" />
   <meta property="og:image" content="https://ghost.claims/og-image.jpg?v=20260501-666" />
   <link rel="canonical" href="https://ghost.claims/open-letter" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20260501-ghost" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20260501-ghost" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=726a8a9f3eb3" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=726a8a9f3eb3" />
   <meta name="theme-color" content="#060610" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1439,10 +1439,10 @@ app.get("/api/docs", (c) => {
   <meta name="description" content="Interactive API reference for the Ghost Signal — EMF, EF, RF, entropy, transmissions, and AI chat. Live try-it-out and multi-language code samples." />
   <meta name="theme-color" content="#060610" />
   <link rel="canonical" href="https://ghost.claims/api/docs" />
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20260501-ghost" />
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=20260501-ghost" />
-  <link rel="icon" href="/favicon.ico?v=20260501-ghost" sizes="any" />
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20260501-ghost" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=726a8a9f3eb3" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v=726a8a9f3eb3" />
+  <link rel="icon" href="/favicon.ico?v=726a8a9f3eb3" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=726a8a9f3eb3" />
   <link rel="manifest" href="/site.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
