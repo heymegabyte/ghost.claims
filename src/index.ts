@@ -596,33 +596,35 @@ app.use("*", async (c, next) => {
   c.res = applyResponseHeaders(c.res, getSecurityHeaders(pathname));
 });
 
-const healthRoute = createRoute({
-  method: "get",
-  path: "/health",
-  summary: "Health check",
-  tags: ["System"],
-  responses: {
-    200: {
-      description: "Worker health",
-      content: {
-        "application/json": {
-          schema: HealthSchema,
+for (const path of ["/health", "/api/health"] as const) {
+  const healthRoute = createRoute({
+    method: "get",
+    path,
+    summary: "Health check",
+    tags: ["System"],
+    responses: {
+      200: {
+        description: "Worker health",
+        content: {
+          "application/json": {
+            schema: HealthSchema,
+          },
         },
       },
     },
-  },
-});
+  });
 
-app.openapi(healthRoute, (c) =>
-  c.json(
-    {
-      status: "ok",
-      version,
-      timestamp: new Date().toISOString(),
-    },
-    200,
-  ),
-);
+  app.openapi(healthRoute, (c) =>
+    c.json(
+      {
+        status: "ok",
+        version,
+        timestamp: new Date().toISOString(),
+      },
+      200,
+    ),
+  );
+}
 
 const metaRoute = createRoute({
   method: "get",
@@ -1784,7 +1786,9 @@ app.get("*", async (c) => {
             ? "/privacy.html"
             : pathname === "/terms"
               ? "/terms.html"
-              : pathname;
+              : pathname === "/og.png"
+                ? "/og-image.png"
+                : pathname;
   const assetUrl = new URL(assetPath, url);
   let assetResponse = await c.env.ASSETS.fetch(new Request(assetUrl.toString(), { method: "GET" }));
 
