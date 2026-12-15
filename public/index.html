@@ -232,7 +232,9 @@
         "isPartOf": { "@type": "WebSite", "url": "https://ghost.claims/" }
       }
     </script>
-  </head>
+    <meta name="x-sovereign-telemetry-pillars" content="posthog,sentry,ga4,gtm-consent-v2,langfuse-2500ms,cf-rum,w3c-traceparent,promptfoo" />
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',security_storage:'granted',wait_for_update:500});</script>
+</head>
   <body data-page="home">
     <a class="tt-skip" href="#main">Skip to content</a>
     <div class="reading-progress" role="presentation" aria-hidden="true"><div class="reading-progress-bar"></div></div>
@@ -330,7 +332,7 @@
       </div>
     </div>
   </div>
-    <nav class="tt-nav__links" aria-label="Utilities"><a class="tt-nav__link tt-nav__cta" href="/#entropy-clock" data-clock-account-link>Login</a></nav>
+    <nav class="tt-nav__links" aria-label="Primary"><a class="tt-nav__link" href="/story">Story</a><a class="tt-nav__link" href="/transmissions">Transmissions</a><a class="tt-nav__link" href="/docs">Developers</a><a class="tt-nav__link tt-nav__cta" href="/#entropy-clock" data-clock-account-link>Login</a></nav>
   </div>
 </header>
     <script type="speculationrules">
@@ -1020,6 +1022,46 @@
             </video>
             <figcaption>THE SIGNAL // FEATURED VIDEO TRANSMISSION</figcaption>
           </figure>
+        </div>
+      </section>
+
+      <section id="explore" class="explore-next reveal-section" aria-labelledby="explore-next-heading">
+        <div class="shell explore-next-shell">
+          <p class="eyebrow">CONTINUE THE SIGNAL // WHERE TO NEXT</p>
+          <h2 id="explore-next-heading">Start with the story. Then go deeper.</h2>
+          <p class="explore-next-lede">The record is open on every side — read the first-person chronology, pull true randomness from a living field, hear the hotline calls, or build on the sensor API. Pick a way in.</p>
+          <div class="hero-actions explore-next-actions">
+            <a class="tt-btn tt-btn--primary" href="/story">Read the full story →</a>
+            <a class="tt-btn tt-btn--ghost" href="tel:+16016666602">Call the hotline · (601) 666-6602</a>
+            <a class="tt-btn tt-btn--ghost" href="/#chat-widget">Ask Signal AI</a>
+          </div>
+          <nav class="explore-next-grid" aria-label="Explore the rest of the site">
+            <a class="explore-card" href="/plates">
+              <span class="explore-card-ic" aria-hidden="true">▣</span>
+              <span class="explore-card-title">The plate archive</span>
+              <span class="explore-card-blurb">The complete vanity-plate photo record and an essay on pattern, perception, and documentation.</span>
+              <span class="explore-card-go" aria-hidden="true">Open the archive →</span>
+            </a>
+            <a class="explore-card" href="/transmissions">
+              <span class="explore-card-ic" aria-hidden="true">☎</span>
+              <span class="explore-card-title">Transmissions</span>
+              <span class="explore-card-blurb">Every call to the AI hotline, transcribed and published as public record. Listen in.</span>
+              <span class="explore-card-go" aria-hidden="true">Read the calls →</span>
+            </a>
+            <a class="explore-card" href="/blog">
+              <span class="explore-card-ic" aria-hidden="true">✦</span>
+              <span class="explore-card-title">The Journal</span>
+              <span class="explore-card-blurb">Reported memory, strange histories, engineering dossiers, and Night Archive field notes.</span>
+              <span class="explore-card-go" aria-hidden="true">Enter the Journal →</span>
+            </a>
+            <a class="explore-card" href="/docs">
+              <span class="explore-card-ic" aria-hidden="true">&lt;/&gt;</span>
+              <span class="explore-card-title">Build on the signal</span>
+              <span class="explore-card-blurb">Integrate the live EMF sensor and pull field-harvested entropy from the documented public API.</span>
+              <span class="explore-card-go" aria-hidden="true">Open the docs →</span>
+            </a>
+          </nav>
+          <p class="explore-next-dispatch">Prefer it by email? <a href="/#newsletter-form">Join the Signal Dispatch →</a></p>
         </div>
       </section>
 

@@ -19,7 +19,8 @@
     "test:runtime-boundary-evidence": "node --test test/runtime-boundary-evidence.test.mjs",
     "test:e2e": "playwright test",
     "test:e2e:headed": "playwright test --headed",
-    "test:e2e:report": "playwright show-report"
+    "test:e2e:report": "playwright show-report",
+    "verify:theme-tools": "node --experimental-strip-types src/theme-tools-thin-shell.ts --verify"
   },
   "dependencies": {
     "@theme.tools/auth": "file:vendor/theme-tools/theme.tools-auth-1.0.2.tgz",
@@ -48,5 +49,11 @@
     "vite": "latest",
     "vitest": "latest",
     "wrangler": "^4"
+  },
+  "themeTools": {
+    "schemaVersion": 2,
+    "consumerMode": "thin-shell",
+    "canonicalPackages": 28,
+    "voiceProvider": "voicekit-17k-grant"
   }
 }

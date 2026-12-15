@@ -11,7 +11,12 @@ export const GHOST_SIGNAL_NAV_LINKS = [
 export const GHOST_SIGNAL_NAV_CONFIG = {
   brand: "GHOST // SIGNAL",
   brandHref: "/",
-  links: [{ label: "Login", href: "/#entropy-clock", cta: true }],
+  links: [
+    { label: "Story", href: "/story" },
+    { label: "Transmissions", href: "/transmissions" },
+    { label: "Developers", href: "/docs" },
+    { label: "Login", href: "/#entropy-clock", cta: true },
+  ],
   layout: "full",
   logo: {
     src: "/logo-nav.png?v=2945c6a-1778550809",
@@ -150,6 +155,10 @@ export const GHOST_SIGNAL_SHELL_CSS = `
 .tt-nav--overlay .tt-nav__links:empty{display:none}
 .tt-nav--overlay .tt-nav__links .tt-nav__link{min-height:44px;padding:10px 15px;border:1px solid rgba(117,238,255,.28);border-radius:14px;background:rgba(4,20,30,.82);text-decoration:none}
 .tt-nav--overlay .tt-nav__links .tt-nav__link:hover{transform:translateY(-1px);border-color:rgba(117,238,255,.7);text-decoration:none}
+.tt-nav--overlay .tt-nav__links{display:flex;align-items:center;gap:10px}
+.tt-nav--overlay .tt-nav__links .tt-nav__link.tt-nav__cta{border-color:rgba(0,229,255,.55);background:rgba(0,48,60,.62);color:#eaffff;font-weight:680}
+.tt-nav--overlay .tt-nav__links .tt-nav__link[aria-current="page"]{border-color:rgba(0,229,255,.7);color:var(--tt-cyan)}
+@media(max-width:860px){.tt-nav--overlay .tt-nav__links .tt-nav__link:not(.tt-nav__cta){display:none}}
 /* Five-pass Browse convergence: silhouette, depth, icon rhythm, interaction, and responsive finish. */
 .tt-nav--overlay .tt-nav__ov-trigger{
   position:relative;isolation:isolate;min-height:44px;padding:9px 17px 9px 14px;gap:11px;overflow:hidden;
@@ -225,7 +234,7 @@ export function renderGhostSignalNav(pathname: string): string {
       '<header class="tt-nav tt-nav--overlay tt-nav--full"',
       '<header class="tt-nav tt-nav--overlay tt-nav--full" data-theme-tools="site-nav"',
     )
-    .replace('<nav class="tt-nav__links">', '<nav class="tt-nav__links" aria-label="Utilities">')
+    .replace('<nav class="tt-nav__links">', '<nav class="tt-nav__links" aria-label="Primary">')
     .replace('href="/#entropy-clock"', 'href="/#entropy-clock" data-clock-account-link');
 }
 

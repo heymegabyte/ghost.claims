@@ -72,3 +72,6 @@ yarn.lock
 *.orig
 *.tmp
 .cache/
+
+# Serena MCP local project tooling
+.serena/

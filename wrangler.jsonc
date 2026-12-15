@@ -50,5 +50,12 @@
     "HISTORY_CACHE_TTL_SECONDS": "15",
     "ENTROPY_CACHE_TTL_SECONDS": "15",
     "PUBLIC_API_RATE_LIMIT_PER_MINUTE": "60"
+  },
+  "observability": {
+    "enabled": true,
+    "head_sampling_rate": 1
+  },
+  "placement": {
+    "mode": "smart"
   }
 }

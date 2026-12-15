@@ -14904,3 +14904,96 @@ main :where(h1, h2, h3) { text-wrap: balance; }
 main :where(p, li, figcaption) { text-wrap: pretty; }
 :where(main, .tt-footer) p + p { margin-block-start: .9em; }
 :where(main, .tt-footer) p { line-height: 1.6; }
+
+/* Closing "where to next" call-to-action — guides the reader from the homepage
+   into the Story and every other surface of the record. */
+.explore-next {
+  position: relative;
+  padding-block: clamp(4rem, 9vw, 7.5rem);
+  border-top: 1px solid rgba(0, 229, 255, 0.14);
+  background:
+    radial-gradient(90% 70% at 50% 0%, rgba(0, 229, 255, 0.07), transparent 60%),
+    linear-gradient(180deg, rgba(5, 10, 22, 0.35), transparent 55%);
+}
+.explore-next-shell { max-width: 72rem; }
+.explore-next h2 {
+  margin: 0.4rem 0 0;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.9rem, 5vw, 3.1rem);
+  line-height: 1.04;
+  letter-spacing: -0.01em;
+}
+.explore-next-lede {
+  margin: 1rem 0 0;
+  max-width: 60ch;
+  color: rgba(224, 240, 255, 0.78);
+  font-size: clamp(1rem, 1.6vw, 1.18rem);
+}
+.explore-next-actions { margin-top: 1.9rem; }
+.explore-next-grid {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 2.6rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+.explore-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 1.5rem 1.4rem 1.3rem;
+  border: 1px solid rgba(117, 238, 255, 0.2);
+  border-radius: 18px;
+  background: linear-gradient(150deg, rgba(7, 23, 33, 0.9), rgba(6, 9, 20, 0.92));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 18px 44px -30px rgba(0, 229, 255, 0.5);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+}
+.explore-card:hover,
+.explore-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: rgba(139, 244, 255, 0.62);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 26px 60px -28px rgba(0, 229, 255, 0.78);
+}
+.explore-card:focus-visible { outline: 2px solid #baf8ff; outline-offset: 4px; }
+.explore-card-ic {
+  font-size: 1.5rem;
+  line-height: 1;
+  color: #00e5ff;
+  filter: drop-shadow(0 0 10px rgba(0, 229, 255, 0.45));
+}
+.explore-card-title {
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.22rem;
+  letter-spacing: -0.005em;
+}
+.explore-card-blurb { color: rgba(214, 230, 245, 0.72); font-size: 0.95rem; line-height: 1.55; }
+.explore-card-go {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #8bf4ff;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.explore-card:hover .explore-card-go,
+.explore-card:focus-visible .explore-card-go { transform: translateX(4px); }
+.explore-next-dispatch {
+  margin-top: 2rem;
+  color: rgba(214, 230, 245, 0.66);
+  font-size: 0.95rem;
+}
+.explore-next-dispatch a { color: #00e5ff; font-weight: 600; text-decoration: none; }
+.explore-next-dispatch a:hover { text-decoration: underline; text-underline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .explore-card,
+  .explore-card-go { transition: none; }
+  .explore-card:hover,
+  .explore-card:focus-visible { transform: none; }
+  .explore-card:hover .explore-card-go,
+  .explore-card:focus-visible .explore-card-go { transform: none; }
+}
