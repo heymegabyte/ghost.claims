@@ -25,7 +25,9 @@ describe("Ghost Signal Journal", () => {
     expect(screen.getAllByAltText("Ghost Signal logo")).toHaveLength(2);
     expect(screen.getAllByAltText("Ghost Signal logo")[0]).toHaveAttribute("src", expect.stringContaining("/logo-nav.png"));
     expect(screen.getByRole("button", { name: "Browse" })).toBeInTheDocument();
-    expect(container.querySelectorAll(".tt-nav__links > .tt-nav__link")).toHaveLength(1);
+    // Primary nav bar = GHOST_SIGNAL_NAV_CONFIG.links (Story, Transmissions, Developers, Login CTA);
+    // the CTA keeps the .tt-nav__link class, so all four are matched.
+    expect(container.querySelectorAll(".tt-nav__links > .tt-nav__link")).toHaveLength(4);
     expect(container.querySelector(".tt-nav__ov-search")).not.toBeInTheDocument();
     expect(container.querySelectorAll(".tt-ov__card")).toHaveLength(6);
     expect(container.querySelector('.tt-ov__card[href="/story"]')).toHaveTextContent("Story");
